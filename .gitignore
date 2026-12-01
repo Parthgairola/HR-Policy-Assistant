@@ -2,3 +2,5 @@
 .venv/
 __pycache__/
 chroma_db/
+hr_chroma_db/
+hr_chroma_db_v2/

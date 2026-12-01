@@ -1,4 +1,3 @@
-
 from dotenv import load_dotenv
 from langchain.chat_models import init_chat_model
 import os
@@ -48,7 +47,7 @@ reranker = CrossEncoderReranker(
 # Initialize the persistent vector database
 vector_store = Chroma(
     embedding_function=embedding_model,
-    persist_directory="hr_chroma_db"
+    persist_directory="hr_chroma_db_v2"
 )
 
 
@@ -81,7 +80,7 @@ prompt = ChatPromptTemplate([
 
 
 # Document ingestion with LangSmith tracing
-@traceable(name="document_ingestion_v2") 
+#@traceable(name="document_ingestion_v2") 
 def document_ingestion(pdf_path:str):
 
     # Generate a hash from the PDF content

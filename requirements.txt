@@ -16,3 +16,4 @@ uvicorn
 python-multipart
 streamlit
 requests
+torch
