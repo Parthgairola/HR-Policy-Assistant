@@ -1,5 +1,7 @@
-.venv
-__pycache__
-.git
+.venv/
+.git/
 .env
-*.pyc
+__pycache__/
+evaluations/
+hr_chroma_db/
+README.md
